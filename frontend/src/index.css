@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fcf8f2;
+    color: #2b211b;
+  }
+
+  .font-editorial {
+    font-family: "Fredoka", "Nunito", sans-serif;
+  }
+}
+
+/* Hide scrollbar on Reels feed while preserving smooth wheel/touch scrolling */
+.reels-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.reels-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.reels-scroll::-webkit-scrollbar-thumb {
+  background: #dfd1c0;
+  border-radius: 9999px;
+}
